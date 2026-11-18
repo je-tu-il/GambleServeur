@@ -1,0 +1,9 @@
+modLoader="lowcodefml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="lucky_arena_rules"
+version="1.0"
+displayName="Lucky Arena - règles du monde"
+displayTest="IGNORE_ALL_VERSION"
+description="Découple la mort partagée et adapte l'XP pour Lucky Arena."

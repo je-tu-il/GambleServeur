@@ -1,0 +1,1 @@
+function lucky_arena:join_lobby

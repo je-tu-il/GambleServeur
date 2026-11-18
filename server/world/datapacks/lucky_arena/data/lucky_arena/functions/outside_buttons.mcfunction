@@ -1,0 +1,12 @@
+execute if block 35 71 0 stone_pressure_plate if block 36 72 1 obsidian run setblock 35 71 0 air
+execute if block 36 72 1 obsidian if block 35 72 1 air run setblock 35 72 1 minecraft:stone_button[face=wall,facing=west]
+execute if block 15 71 31 stone_pressure_plate if block 16 72 32 obsidian run setblock 15 71 31 air
+execute if block 16 72 32 obsidian if block 16 72 31 air run setblock 16 72 31 minecraft:stone_button[face=wall,facing=north]
+execute if block -15 71 31 stone_pressure_plate if block -14 72 32 obsidian run setblock -15 71 31 air
+execute if block -14 72 32 obsidian if block -14 72 31 air run setblock -14 72 31 minecraft:stone_button[face=wall,facing=north]
+execute if block -35 71 0 stone_pressure_plate if block -36 72 1 obsidian run setblock -35 71 0 air
+execute if block -36 72 1 obsidian if block -35 72 1 air run setblock -35 72 1 minecraft:stone_button[face=wall,facing=east]
+execute if block -15 71 -31 stone_pressure_plate if block -14 72 -32 obsidian run setblock -15 71 -31 air
+execute if block -14 72 -32 obsidian if block -14 72 -31 air run setblock -14 72 -31 minecraft:stone_button[face=wall,facing=south]
+execute if block 15 71 -31 stone_pressure_plate if block 16 72 -32 obsidian run setblock 15 71 -31 air
+execute if block 16 72 -32 obsidian if block 16 72 -31 air run setblock 16 72 -31 minecraft:stone_button[face=wall,facing=south]

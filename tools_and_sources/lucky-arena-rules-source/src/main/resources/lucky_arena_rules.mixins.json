@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "lucky.arena.compat",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ArenaLivesMixin",
+    "ArenaXpMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

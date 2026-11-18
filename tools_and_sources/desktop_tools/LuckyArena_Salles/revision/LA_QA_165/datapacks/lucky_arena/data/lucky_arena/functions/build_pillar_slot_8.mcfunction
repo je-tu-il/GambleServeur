@@ -1,0 +1,37 @@
+# Build Pillar Slot 8 at (21, 75, -21)
+fill 18 45 -24 24 85 -18 air
+setblock 21 50 -21 lucky:lucky_block
+setblock 21 51 -21 lucky:pink_lucky_block
+setblock 21 52 -21 lucky:elemental_lucky_block
+setblock 21 53 -21 lucky:fire_lucky_block
+setblock 21 54 -21 lucky:water_lucky_block
+setblock 21 55 -21 lucky:chaosluckyblock
+setblock 21 56 -21 lucky:summer_lucky_block
+setblock 21 57 -21 lucky:eleice_lucky_block
+setblock 21 58 -21 lucky:elefire_lucky_block
+setblock 21 59 -21 lucky:elewind_lucky_block
+setblock 21 60 -21 lucky:elergy_lucky_block
+setblock 21 61 -21 lucky:desert_lucky_block
+setblock 21 62 -21 lucky:amongus_lucky_block
+setblock 21 63 -21 lucky:morbius_lucky_block
+setblock 21 64 -21 lucky:toolluckyblock
+setblock 21 65 -21 lucky:yummyluckyblock
+setblock 21 66 -21 lucky:lucky_world_invasion_lucky_block
+setblock 21 67 -21 lucky:lucky_block
+setblock 21 68 -21 lucky:pink_lucky_block
+setblock 21 69 -21 lucky:elemental_lucky_block
+setblock 21 70 -21 lucky:fire_lucky_block
+setblock 21 71 -21 lucky:water_lucky_block
+setblock 21 72 -21 lucky:chaosluckyblock
+setblock 21 73 -21 lucky:summer_lucky_block
+setblock 21 74 -21 lucky:eleice_lucky_block
+setblock 20 75 -22 lucky:lucky_block
+setblock 20 75 -21 lucky:pink_lucky_block
+setblock 20 75 -20 lucky:elemental_lucky_block
+setblock 21 75 -22 lucky:fire_lucky_block
+setblock 21 75 -21 lucky:water_lucky_block
+setblock 21 75 -20 lucky:chaosluckyblock
+setblock 22 75 -22 lucky:summer_lucky_block
+setblock 22 75 -21 lucky:eleice_lucky_block
+setblock 22 75 -20 lucky:elefire_lucky_block
+setblock 21 76 -21 minecraft:chest{Items:[{Slot:0b,id:"lucky:lucky_block",Count:64b},{Slot:1b,id:"lucky:pink_lucky_block",Count:64b},{Slot:2b,id:"lucky:elemental_lucky_block",Count:64b},{Slot:3b,id:"lucky:fire_lucky_block",Count:64b},{Slot:4b,id:"lucky:water_lucky_block",Count:64b},{Slot:5b,id:"lucky:chaosluckyblock",Count:64b},{Slot:6b,id:"lucky:summer_lucky_block",Count:64b},{Slot:7b,id:"lucky:eleice_lucky_block",Count:64b},{Slot:8b,id:"lucky:elefire_lucky_block",Count:64b},{Slot:9b,id:"lucky:elewind_lucky_block",Count:64b},{Slot:10b,id:"lucky:elergy_lucky_block",Count:64b},{Slot:11b,id:"lucky:desert_lucky_block",Count:64b},{Slot:12b,id:"lucky:amongus_lucky_block",Count:64b},{Slot:13b,id:"lucky:morbius_lucky_block",Count:64b},{Slot:14b,id:"lucky:toolluckyblock",Count:64b},{Slot:15b,id:"lucky:yummyluckyblock",Count:64b},{Slot:16b,id:"lucky:lucky_world_invasion_lucky_block",Count:64b},{Slot:17b,id:"minecraft:iron_pickaxe",Count:1b},{Slot:18b,id:"minecraft:cobblestone",Count:64b},{Slot:19b,id:"minecraft:cobblestone",Count:64b},{Slot:20b,id:"minecraft:water_bucket",Count:1b},{Slot:21b,id:"minecraft:cooked_beef",Count:32b},{Slot:22b,id:"minecraft:golden_apple",Count:4b},{Slot:23b,id:"minecraft:bow",Count:1b},{Slot:24b,id:"minecraft:arrow",Count:64b},{Slot:25b,id:"lucky:lucky_block",Count:64b},{Slot:26b,id:"lucky:chaosluckyblock",Count:64b}]}

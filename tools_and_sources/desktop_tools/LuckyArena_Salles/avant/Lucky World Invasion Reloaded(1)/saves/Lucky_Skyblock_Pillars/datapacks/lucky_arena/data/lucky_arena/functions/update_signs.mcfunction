@@ -1,0 +1,5 @@
+execute if score #current lb_mode matches 0 run data modify block -6 154 9 front_text.messages[1] set value '{"text":"SKYBLOCK LUCKY","color":"aqua","bold":true}'
+execute if score #current lb_mode matches 1 run data modify block -6 154 9 front_text.messages[1] set value '{"text":"PILIERS","color":"aqua","bold":true}'
+execute if score #current lb_mode matches 2 run data modify block -6 154 9 front_text.messages[1] set value '{"text":"LUCKY BEDWARS","color":"aqua","bold":true}'
+execute if score #current lb_mode matches 3 run data modify block -6 154 9 front_text.messages[1] set value '{"text":"CASINO BLACKJACK","color":"aqua","bold":true}'
+data modify block -2 154 9 front_text.messages[1] set value '{"score":{"name":"#current","objective":"lb_players"},"color":"yellow","bold":true}'

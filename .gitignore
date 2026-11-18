@@ -1,0 +1,9 @@
+﻿logs/
+crash-reports/
+guest_test_archive/
+*.log
+*.log.gz
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
